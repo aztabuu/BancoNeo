@@ -5,11 +5,11 @@ title: Actualización artefactos del proyecto(Diagrama de contexto y actores)
 
 Diagrama de contexto de Análisis y diseño de software **2025-2:**
 
-![Captura de pantalla 2025-09-24 173522.png](uploads/faa644f6d34e5f681dfbf79e1dc79df8/Captura_de_pantalla_2025-09-24_173522.png){width="900" height="439"}
+![Captura de pantalla 2025-09-24 173522.png](uploads/faa644f6d34e5f681dfbf79e1dc79df8/Captura_de_pantalla_2025-09-24_173522.png)
 
 Diagrama de contexto actualizado de ingeniería de software **2026-1:**
 
-**![image.png](uploads/1d68dadebed09284d429b330b31f595b/image.png){width="900" height="388"}**
+**![image.png](uploads/1d68dadebed09284d429b330b31f595b/image.png)**
 
 #### **Cambios realizados:**
 

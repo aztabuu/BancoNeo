@@ -18,4 +18,4 @@
 
 ## Diagrama de contexto
 
-![image.png](uploads/141eff0ec1db08c9e57f9df57cc52f25/image.png){width=900 height=388}
+![image.png](uploads/141eff0ec1db08c9e57f9df57cc52f25/image.png)

@@ -6,11 +6,11 @@ Este modelo busca reflejar de manera abstracta el flujo descrito en la entrevist
 
 Además, vimos conveniente agregar los atributos a las entidades y darles una relación con las reglas descritas en la reunión.
 
-![image.png](uploads/3ee3332c5b28febf46e711f36679c25e/image.png){width="422" height="600"}
+![image.png](uploads/3ee3332c5b28febf46e711f36679c25e/image.png)
 
 ## Modelo de Dominio 2026-1
 
-![image.png](uploads/47d6b5e7e39e12517abae1015470efd9/image.png){width=424 height=600}
+![image.png](uploads/47d6b5e7e39e12517abae1015470efd9/image.png)
 
 ## Justificación de Cambios: Modelo de Dominio (Hito2)
 

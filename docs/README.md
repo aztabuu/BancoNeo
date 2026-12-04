@@ -1,4 +1,4 @@
-## 4. Índice de Documentación (Orden Cronológico)
+## Índice de Documentación (Orden Cronológico)
 
 La documentación de ingeniería está organizada siguiendo la progresión del ciclo de vida del proyecto:
 

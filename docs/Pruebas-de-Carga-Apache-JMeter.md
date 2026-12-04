@@ -47,11 +47,11 @@ Para este proyecto, hemos diseñado 3 casos de prueba orientados a los endpoints
 
 ### 2.1 Gráfico del Tiempo de Respuesta
 
-![RPTgraph.png](uploads/83d7ca5d9316299598fabe2e58903753/RPTgraph.png){width="851" height="436"}
+![RPTgraph.png](uploads/83d7ca5d9316299598fabe2e58903753/RPTgraph.png)
 
 ### 2.2 Summary Report
 
-![SummaryReport.png](uploads/8007733b412122b3cd3bd65e5df47dfc/SummaryReport.png){width="852" height="186"}
+![SummaryReport.png](uploads/8007733b412122b3cd3bd65e5df47dfc/SummaryReport.png)
 
 ## 3. Análisis de Resultados
 
